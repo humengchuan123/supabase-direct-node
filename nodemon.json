@@ -1,0 +1,16 @@
+{
+    "watch": [
+        "bin/",
+        "routes/",
+        "views/",
+        "config/",
+        "app.js"
+    ],
+    "ext": "js,json,jade,css",
+    "ignore": [
+        "node_modules/*",
+        "*.log",
+        ".git"
+    ],
+    "delay": 1000
+}
